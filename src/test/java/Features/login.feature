@@ -1,4 +1,4 @@
-Feature: User Login
+Feature: Login functionality
   As a registered user I want to login to Ndosi's main page so I can access my learning material
 
   Scenario Outline: Successful login with valid credentials
